@@ -1,4 +1,4 @@
-# Blog: Week 1
+
 Subin Santhosh
 31/07/2025
 
