@@ -5,9 +5,9 @@ Subin Santhosh
 ## Week 1 Progress
 * Joined the DistroTrack-D team with Aditya and Sachin.
 * Enrolled in the project and joined the group’s Slack channel.
-* Created my personal folder in GitHub and explored how we’ll manage files.
-* Scheduled our first group meeting for Friday at 10:30 AM.
-* Read the project brief and one research paper related to object tracking.
+* Created my personal folder in GitHub.
+* Scheduled our first group meeting for Friday at 10.30am.
+* Read the project pdf and one research paper related to object tracking.
 
 ## Questions for Supervisor Meeting
 * Do we need to track people across multiple cameras or just detect them in each one?
@@ -21,7 +21,6 @@ Subin Santhosh
 * Start testing OpenCV and basic object detection.
 * Look into sending detection data to the backend via API.
 * Will update the Wiki after the team meeting with roles and progress tomorrow Friday 10.30am.
-
 
 
 ## Paper Review
