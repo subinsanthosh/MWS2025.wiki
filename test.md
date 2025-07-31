@@ -25,21 +25,20 @@ Subin Santhosh
 
 
 ## Paper Review
+
 I reviewed one of the papers.
 Paper: Online clustering-based multi-camera vehicle tracking in scenarios with overlapping FOVs
 <aside>
-Authors: Elena Luna, Juan C. SanMiguel, José M. Martínez, Marcos Escudero-Viñolo
+Authors: Elena Luna, Juan C. SanMiguel, Jose M. Martinez, Marcos Escudero Vinolo,
 
 Link: https://doi.org/10.1007/s11042-022-11923-2
 
 Publication: Multimedia Tools and Applications, 2022
 
 </aside>
-1.1 Research Question
-How can we achieve low-latency, real-time multi-camera vehicle tracking in traffic intersections with overlapping fields of view—without requiring offline post-processing, predefined motion patterns, or manual annotations?
 
-1.2 Conclusion
-The authors propose a fully online pipeline that processes video streams frame-by-frame. Using vehicle detection, GPS-projected locations, appearance features, and agglomerative clustering, their method tracks vehicles across multiple cameras in real-time. The system avoids tracklet generation and post-processing, yet achieves state-of-the-art results in identification F1 score with significantly lower latency than existing methods.
 
-1.3 Application to Project
-This paper is highly relevant for our project. Its emphasis on online clustering and detection-to-detection association (rather than tracklet-level or offline processing) could directly influence our tracking architecture. The modular pipeline (detection → projection → clustering → temporal linking) provides a blueprint we could adapt to our Raspberry Pi-based edge system. The occlusion handling strategies, use of calibrated homographies, and the training of robust feature embeddings also give us multiple components to explore and test in our own implementation.
+## Overview
+The authors propose a fully online system that processes video streams frame by frame. Using vehicle detection and GPS locations and appearance and features, their method tracks vehicles across multiple cameras in real time. The system has a lower latency than existing methods.
+
+This paper is on online clustering and detection to detection association rather than offline processing. It could help with our tracking architecture. Detection, projection, clustering, temporal linking, we could use the same flow for our Raspberry Pi system.
