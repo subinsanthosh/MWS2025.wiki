@@ -1,35 +1,31 @@
-= Blog: Week 1 =
-'''Subin Sonu'''
-01/08/2025
+# Blog: Week 1
+Subin Santhosh
+31/07/2025
 
-== Weekly Outcomes ==
+## Week 1 Progress
 * Joined the DistroTrack-D team with Aditya and Sachin.
 * Enrolled in the project and joined the group’s Slack channel.
 * Created my personal folder in GitHub and explored how we’ll manage files.
 * Scheduled our first group meeting for Friday at 10:30 AM.
 * Read the project brief and one research paper related to object tracking.
-* Started learning OpenCV and checking if YOLOv5-lite can run well on Raspberry Pi.
 
-== Questions for Supervisor Meeting ==
-* Can we use YOLOv5-lite for detection on Raspberry Pi?
+## Questions for Supervisor Meeting
 * Do we need to track people across multiple cameras or just detect them in each one?
 * Is it fine to begin testing with only one Pi?
+* Where can we get the raspberry pi and camera kit from?
 * What exactly is expected in the Week 4 mini-demo?
 * Will we get help if we run into issues with hardware setup?
 
-== Tool Learning Plan ==
+## Learning Plan 
 * Set up Raspberry Pi and connect camera module.
 * Start testing OpenCV and basic object detection.
-* Explore lightweight models like YOLOv5-lite.
-* Look into sending detection data to the backend (via API).
-* Will update the Wiki after the team meeting with roles and progress.
+* Look into sending detection data to the backend via API.
+* Will update the Wiki after the team meeting with roles and progress tomorrow Friday 10.30am.
 
 
 
-
-Paper Review
-This week, I reviewed one of the most relevant papers in our domain.
-
+## Paper Review
+I reviewed one of the papers.
 Paper: Online clustering-based multi-camera vehicle tracking in scenarios with overlapping FOVs
 <aside>
 Authors: Elena Luna, Juan C. SanMiguel, José M. Martínez, Marcos Escudero-Viñolo
